@@ -1,0 +1,61 @@
+nohup: ignoring input
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_10-hpt_xgboost , runid:  f72dc767-dfaa-4134-aa80-9765e0524d25
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_10-hpt_catboost , runid:  7a6dffb0-f52f-4b67-86b6-60e6ccaa4a4e
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_10-hpt_gbdt , runid:  19f7a076-4b82-4518-a9d1-589e4ad9bd1f
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_10-hpt_rf , runid:  c076b0f6-e9dc-4000-9c84-41fbc29b3612
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_1-hpt_xgboost , runid:  094a530a-3c9e-4bb9-ae91-da396f07ab3c
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_1-hpt_catboost , runid:  d8cf9e8c-1d85-4d5b-beb9-d6d0be3ae00b
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_1-hpt_gbdt , runid:  f5217ce8-3888-4bb9-be78-ef2d2748120c
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_1-hpt_rf , runid:  fa7197bf-b449-4e81-89d8-8b24483802b1
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_20-hpt_xgboost , runid:  2bfc6e9b-467c-4f91-bbfe-480e9cfa7eb2
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_20-hpt_catboost , runid:  a8f7144f-1e55-44a6-9c9b-77f012c9641e
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_20-hpt_gbdt , runid:  19bd2de1-694d-48c6-a875-b532159de3f7
+Start creating tasks
+Configuring tasks
+Generating paramter sets
+Submitting to namespace ebay-rno
+emb_128-ksigma_20-hpt_rf , runid:  92ffce20-7fcb-4fca-9f5c-58f272843a49

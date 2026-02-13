@@ -1,0 +1,1 @@
+{"method": "xgboost", "params": {"n_estimators": 55, "max_depth": 9, "reg_alpha": 0.18178707001130617}, "cvscore": 0.3420236680194245, "score_train": 0.34342276893199053, "score_test": 0.45936807312964967, "time_train": 37.316016886383295, "time_test": 2.908456191420555}

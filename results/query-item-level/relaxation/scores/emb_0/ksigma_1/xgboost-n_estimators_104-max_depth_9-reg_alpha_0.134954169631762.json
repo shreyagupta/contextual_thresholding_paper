@@ -1,0 +1,1 @@
+{"method": "xgboost", "params": {"n_estimators": 104, "max_depth": 9, "reg_alpha": 0.134954169631762}, "cvscore": 0.35388596348419926}

@@ -1,0 +1,1 @@
+{"method": "gbdt", "params": {"n_estimators": 13, "max_depth": 7, "ccp_alpha": 0.00010724714535587553}, "cvscore": 0.21687371687991885}

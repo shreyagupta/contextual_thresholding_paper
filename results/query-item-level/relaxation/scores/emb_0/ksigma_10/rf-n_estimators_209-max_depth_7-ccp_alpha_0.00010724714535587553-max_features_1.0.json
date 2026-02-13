@@ -1,0 +1,1 @@
+{"method": "rf", "params": {"n_estimators": 209, "max_depth": 7, "ccp_alpha": 0.00010724714535587553, "max_features": 1.0}, "cvscore": 0.1897043806058618}

@@ -1,0 +1,1 @@
+{"method": "catboost", "params": {"n_estimators": 6, "max_depth": 2}, "cvscore": 0.1578867716960422, "score_train": 0.15788747107005574, "score_test": 0.13183229144837005, "time_train": 18.272525638341904, "time_test": 1.4691825732588768, "recall_train_est": 0.3320408068083113, "recall_test_est": 0.48168548008509576, "recall_total_est": 0.33228836188144756}

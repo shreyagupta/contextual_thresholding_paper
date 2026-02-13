@@ -1,0 +1,1 @@
+{"method": "gbdt", "params": {"n_estimators": 122, "max_depth": 3, "ccp_alpha": 0.011962762695514977}, "cvscore": -2.002543912471566e-07, "score_train": 0.0, "score_test": -0.2764346201865764, "time_train": 10591.696440182626, "time_test": 9.956424452364445, "recall_train_est": 0.32136030331556836, "recall_test_est": 0.7341431431095703, "recall_total_est": 0.32161181673354106}
